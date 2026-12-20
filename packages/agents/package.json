@@ -25,8 +25,8 @@
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "@types/node": "22.20.7",
-    "brace-expansion": "5.1.2",
+    "@types/node": "22.20.8",
+    "brace-expansion": "5.1.6",
     "typescript": "^5.4.0",
     "vitest": "^4.1.12"
   }
